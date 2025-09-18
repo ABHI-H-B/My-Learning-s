@@ -12,11 +12,11 @@ public class binarysearch {
         }
         System.out.println("enter the value to search");
         int val=in.nextInt();
-        Arrays.sort(arr);
+        //Arrays.sort(arr);
         int low=0;
         int high=n-1;
         
-        while(low<high){
+        while(low<=high){
             int mid=(low+high)/2;
             if(arr[mid]==val){
                 System.out.println("position " + (mid+1));
